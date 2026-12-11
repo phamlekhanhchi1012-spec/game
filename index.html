@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f2e8" />
+  <meta name="description" content="Pho Mai Pham Le — bộ bài party game hỗn loạn." />
+  <title>Pho Mai Pham Le — Party Cards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">PHO MAI PHAM LE<span>✳</span></a>
+    <span class="top-note">BỘ BÀI KHÔNG ỔN LẮM</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-label="Giới thiệu">
+      <p class="eyebrow">A VERY unserious PARTY GAME</p>
+      <h1>RÚT ĐI.<br><span>ĐỪNG HỎI.</span></h1>
+    </section>
+
+    <nav class="filters" aria-label="Lọc thẻ">
+      <button class="filter active" data-category="ALL" aria-pressed="true">TẤT CẢ</button>
+      <button class="filter" data-category="CHALLENGE" aria-pressed="false">THỬ THÁCH</button>
+      <button class="filter" data-category="QUESTION" aria-pressed="false">SỰ THẬT</button>
+      <button class="filter" data-category="VOTE" aria-pressed="false">BÌNH CHỌN</button>
+      <button class="filter" data-category="BRAINROT" aria-pressed="false">BRAINROT</button>
+    </nav>
+
+    <section class="game" aria-label="Bộ bài">
+      <div class="card-stage" id="card-stage">
+        <article class="card card-back" id="card-back" aria-label="Mặt sau của lá bài">
+          <div class="back-orbit orbit-one"></div>
+          <div class="back-orbit orbit-two"></div>
+          <img class="back-collage" src="/assets/memes/brainrot-collage.jpg" alt="Bốn nhân vật brainrot" />
+          <span class="back-corner corner-top">ỦA?</span>
+          <span class="back-corner corner-bottom">HÊN XUI THÔI ✳</span>
+        </article>
+
+        <article class="card card-front hidden" id="card-front" aria-live="polite">
+          <div class="front-head">
+            <span class="card-index" id="card-number">#001</span>
+            <span class="category-label" id="category-label">THỬ THÁCH</span>
+          </div>
+          <div class="character">
+            <img id="card-image" src="/assets/memes/tung-drum.png" alt="Nhân vật meme" />
+          </div>
+          <div class="prompt-wrap">
+            <p class="prompt" id="prompt"></p>
+          </div>
+        </article>
+      </div>
+
+      <button class="draw-button" id="draw-button" type="button">
+        <span id="button-label">RÚT 1 LÁ</span><span class="button-icon" aria-hidden="true">↗</span>
+      </button>
+      <p class="tiny-note" id="pool-count">CHỌN ĐẠI ĐI, ĐỪNG RUN.</p>
+    </section>
+
+    <footer>CHƠI VUI THÔI. KHÔNG AI BỊ ÉP UỐNG CẢ.</footer>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
